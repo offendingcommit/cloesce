@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(make build)",
+      "Bash(make test)",
+      "Bash(make format)",
+      "Bash(make all)",
+      "Bash(cd src/ts && npm run *)",
+      "Bash(cd src/ts && npm install)",
+      "Bash(cd src/ts && npm test)",
+      "Bash(cd src/ts && npx oxlint .)",
+      "Bash(cd src/ts && npx vitest *)",
+      "Bash(cd src/orm && cargo *)",
+      "Bash(cd src/generator && cargo *)",
+      "Bash(cd tests/regression && cargo run --bin regression *)",
+      "Bash(cd tests/regression && cargo run --bin update *)",
+      "Bash(cd tests/e2e && npm *)",
+      "Bash(cargo fmt *)",
+      "Bash(cargo clippy *)",
+      "Bash(cargo test *)",
+      "Bash(cargo build *)",
+      "Bash(.claude/scripts/*)"
+    ]
+  }
+}
